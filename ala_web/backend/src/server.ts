@@ -7,8 +7,9 @@ import hmacRoutes from './routes/hmac';
 const app = express();
 const PORT: number = 5000;
 
+
 app.use(cors({
-    origin: ['http://localhost:5173', 'https://your-frontend-url.onrender.com'],
+    origin: ['http://localhost:5173', 'https://cns-fe.vercel.app'],
     credentials: true
 }));
 
