@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import axios from 'axios';
 
-const API_URL = 'http://localhost:5000/api/signature';
+const API_URL = 'https://cns-be-ikdc.onrender.com/api/signature';
 
 const DigitalSignature = () => {
   const [publicKey, setPublicKey] = useState('');

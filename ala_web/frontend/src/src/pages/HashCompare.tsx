@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import axios from 'axios';
 
-const API_URL = 'http://localhost:5000/api/hash';
+const API_URL = 'https://cns-be-ikdc.onrender.com/api/hash';
 
 const HashCompare = () => {
   const [originalMessage, setOriginalMessage] = useState('Cryptography and Network Security Assignment');
